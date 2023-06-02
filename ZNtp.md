@@ -2,7 +2,7 @@
 
 ### bool GetStatus()
 
-### void Update(single dt)
+### void Update(float dt)
 
 ### void NtpThread()
 

@@ -1,24 +1,24 @@
-### void SetUID(int64 uid)
+### void SetUID(long uid)
 
-### void AddPeer(ZNetPeer peer)
+### void AddPeer([ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) peer)
 
-### void RemovePeer(ZNetPeer peer)
+### void RemovePeer([ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) peer)
 
-### ZNetPeer GetPeer(int64 uid)
+### [ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) GetPeer(long uid)
 
-### void InvokeRoutedRPC(int64 targetPeerID, string methodName, Object[] parameters)
+### void InvokeRoutedRPC(long targetPeerID, string methodName, Object[] parameters)
 
 ### void InvokeRoutedRPC(string methodName, Object[] parameters)
 
-### int64 GetServerPeerID()
+### long GetServerPeerID()
 
-### void InvokeRoutedRPC(int64 targetPeerID, ZDOID targetZDO, string methodName, Object[] parameters)
+### void InvokeRoutedRPC(long targetPeerID, [ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) targetZDO, string methodName, Object[] parameters)
 
-### void RouteRPC(RoutedRPCData rpcData)
+### void RouteRPC([RoutedRPCData](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/RoutedRPCData) rpcData)
 
-### void RPC_RoutedRPC(ZRpc rpc, ZPackage pkg)
+### void RPC_RoutedRPC([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, [ZPackage](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZPackage) pkg)
 
-### void HandleRoutedRPC(RoutedRPCData data)
+### void HandleRoutedRPC([RoutedRPCData](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/RoutedRPCData) data)
 
 ### void Register(string name, Action`1[Int64] f)
 

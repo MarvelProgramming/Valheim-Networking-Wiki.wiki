@@ -4,4 +4,4 @@
 
 ### void GetAndResetStats(int totalSent, int totalRecv)
 
-### void GetConnectionQuality(single localQuality, single remoteQuality, int ping, single outByteSec, single inByteSec)
+### void GetConnectionQuality(float localQuality, float remoteQuality, int ping, float outByteSec, float inByteSec)

@@ -1,10 +1,10 @@
 ### string ToString()
 
-### bool op_Equality(ZDOID a, ZDOID b)
+### bool op_Equality([ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) a, [ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) b)
 
-### bool op_Inequality(ZDOID a, ZDOID b)
+### bool op_Inequality([ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) a, [ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) b)
 
-### bool Equals(ZDOID other)
+### bool Equals([ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) other)
 
 ### int GetHashCode()
 

@@ -4,11 +4,11 @@
 
 ### void Shutdown()
 
-### void AddInstance(ZDO zdo, ZNetView nview)
+### void AddInstance([ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) zdo, [ZNetView](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetView) nview)
 
-### bool IsPrefabZDOValid(ZDO zdo)
+### bool IsPrefabZDOValid([ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) zdo)
 
-### GameObject CreateObject(ZDO zdo)
+### GameObject CreateObject([ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) zdo)
 
 ### void Destroy(GameObject go)
 
@@ -22,23 +22,23 @@
 
 ### bool InLoadingScreen()
 
-### void CreateObjects(List<ZDO> currentNearObjects, List<ZDO> currentDistantObjects)
+### void CreateObjects(List\<[ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO)\> currentNearObjects, List\<[ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO)\> currentDistantObjects)
 
-### void CreateObjectsSorted(List<ZDO> currentNearObjects, int maxCreatedPerFrame, int created)
+### void CreateObjectsSorted(List\<[ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO)\> currentNearObjects, int maxCreatedPerFrame, int created)
 
-### int ZDOCompare(ZDO x, ZDO y)
+### int ZDOCompare([ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) x, [ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) y)
 
-### void CreateDistantObjects(List<ZDO> objects, int maxCreatedPerFrame, int created)
+### void CreateDistantObjects(List\<[ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO)\> objects, int maxCreatedPerFrame, int created)
 
-### void OnZDODestroyed(ZDO zdo)
+### void OnZDODestroyed([ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) zdo)
 
-### void RemoveObjects(List<ZDO> currentNearObjects, List<ZDO> currentDistantObjects)
+### void RemoveObjects(List\<[ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO)\> currentNearObjects, List\<[ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO)\> currentDistantObjects)
 
-### ZNetView FindInstance(ZDO zdo)
+### [ZNetView](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetView) FindInstance([ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) zdo)
 
-### bool HaveInstance(ZDO zdo)
+### bool HaveInstance([ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) zdo)
 
-### GameObject FindInstance(ZDOID id)
+### GameObject FindInstance([ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) id)
 
 ### void Update()
 
@@ -58,6 +58,6 @@
 
 ### void SpawnObject(Vector3 pos, Quaternion rot, GameObject prefab)
 
-### List<String> GetPrefabNames()
+### List\<String\> GetPrefabNames()
 
-### void RPC_SpawnObject(int64 spawner, Vector3 pos, Quaternion rot, int prefabHash)
+### void RPC_SpawnObject(long spawner, Vector3 pos, Quaternion rot, int prefabHash)

@@ -1,8 +1,8 @@
 ### void Load(Byte[] data)
 
-### void Write(ZPackage pkg)
+### void Write([ZPackage](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZPackage) pkg)
 
-### void WriteCompressed(ZPackage pkg)
+### void WriteCompressed([ZPackage](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZPackage) pkg)
 
 ### void Write(Byte[] array)
 
@@ -16,21 +16,21 @@
 
 ### void Write(int data)
 
-### void Write(int16 data)
+### void Write(short data)
 
 ### void Write(uint32 data)
 
-### void Write(uint64 data)
+### void Write(ulong data)
 
-### void Write(int64 data)
+### void Write(long data)
 
-### void Write(single data)
+### void Write(float data)
 
 ### void Write(double data)
 
 ### void Write(string data)
 
-### void Write(ZDOID id)
+### void Write([ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) id)
 
 ### void Write(Vector3 v3)
 
@@ -38,7 +38,7 @@
 
 ### void Write(Quaternion q)
 
-### ZDOID ReadZDOID()
+### [ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) ReadZDOID()
 
 ### bool ReadBool()
 
@@ -48,17 +48,17 @@
 
 ### sbyte ReadSByte()
 
-### int16 ReadShort()
+### short ReadShort()
 
 ### int ReadInt()
 
 ### uint32 ReadUInt()
 
-### int64 ReadLong()
+### long ReadLong()
 
-### uint64 ReadULong()
+### ulong ReadULong()
 
-### single ReadSingle()
+### float ReadSingle()
 
 ### double ReadDouble()
 
@@ -70,11 +70,11 @@
 
 ### Quaternion ReadQuaternion()
 
-### ZPackage ReadCompressedPackage()
+### [ZPackage](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZPackage) ReadCompressedPackage()
 
-### ZPackage ReadPackage()
+### [ZPackage](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZPackage) ReadPackage()
 
-### void ReadPackage(zpackage pkg)
+### void ReadPackage([zpackage](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/zpackage) pkg)
 
 ### Byte[] ReadByteArray()
 

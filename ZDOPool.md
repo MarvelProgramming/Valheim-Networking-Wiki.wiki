@@ -1,12 +1,12 @@
-### ZDO Create(ZDOMan man, ZDOID id, Vector3 position)
+### [ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) Create([ZDOMan](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOMan) man, [ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) id, Vector3 position)
 
-### ZDO Create(ZDOMan man)
+### [ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) Create([ZDOMan](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOMan) man)
 
-### void Release(Dictionary`2[ZDOID,ZDO] objects)
+### void Release(Dictionary`2[[ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID),ZDO] objects)
 
-### void Release(ZDO zdo)
+### void Release([ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) zdo)
 
-### ZDO Get()
+### [ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) Get()
 
 ### int GetPoolSize()
 

@@ -2,21 +2,21 @@
 
 ### void SendPlayerList()
 
-### void RPC_PlayerList(ZRpc rpc, ZPackage pkg)
+### void RPC_PlayerList([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, [ZPackage](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZPackage) pkg)
 
-### List<PlayerInfo> GetPlayerList()
+### List\<PlayerInfo\> GetPlayerList()
 
-### void GetOtherPublicPlayers(List<PlayerInfo> playerList)
+### void GetOtherPublicPlayers(List\<PlayerInfo\> playerList)
 
 ### int GetNrOfPlayers()
 
-### void GetNetStats(single localQuality, single remoteQuality, int ping, single outByteSec, single inByteSec)
+### void GetNetStats(float localQuality, float remoteQuality, int ping, float outByteSec, float inByteSec)
 
 ### void SetNetTime(double time)
 
 ### DateTime GetTime()
 
-### single GetWrappedDayTimeSeconds()
+### float GetWrappedDayTimeSeconds()
 
 ### double GetTimeSeconds()
 
@@ -24,47 +24,47 @@
 
 ### bool HasBadConnection()
 
-### single GetServerPing()
+### float GetServerPing()
 
-### ZNetPeer GetServerPeer()
+### [ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) GetServerPeer()
 
-### ZRpc GetServerRPC()
+### [ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) GetServerRPC()
 
-### List<ZNetPeer> GetPeers()
+### List\<[ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer)\> GetPeers()
 
-### void RemotePrint(ZRpc rpc, string text)
+### void RemotePrint([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, string text)
 
-### void RPC_RemotePrint(ZRpc rpc, string text)
+### void RPC_RemotePrint([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, string text)
 
 ### void Kick(string user)
 
-### void RPC_Kick(ZRpc rpc, string user)
+### void RPC_Kick([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, string user)
 
-### void RPC_Kicked(ZRpc rpc)
+### void RPC_Kicked([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc)
 
 ### void InternalKick(string user)
 
-### void InternalKick(ZNetPeer peer)
+### void InternalKick([ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) peer)
 
 ### bool IsAllowed(string hostName, string playerName)
 
 ### void Ban(string user)
 
-### void RPC_Ban(ZRpc rpc, string user)
+### void RPC_Ban([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, string user)
 
-### void InternalBan(ZRpc rpc, string user)
+### void InternalBan([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, string user)
 
 ### void Unban(string user)
 
-### void RPC_Unban(ZRpc rpc, string user)
+### void RPC_Unban([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, string user)
 
-### void InternalUnban(ZRpc rpc, string user)
+### void InternalUnban([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, string user)
 
 ### void PrintBanned()
 
-### void RPC_PrintBanned(ZRpc rpc)
+### void RPC_PrintBanned([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc)
 
-### void InternalPrintBanned(ZRpc rpc)
+### void InternalPrintBanned([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc)
 
 ### string ServerPasswordSalt()
 
@@ -88,7 +88,7 @@
 
 ### void OnDestroy()
 
-### ZNetPeer Connect(ISocket socket)
+### [ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) Connect(ISocket socket)
 
 ### void Connect(string remotePlayerId)
 
@@ -98,39 +98,39 @@
 
 ### void Connect(string host, int port)
 
-### void UpdateClientConnector(single dt)
+### void UpdateClientConnector(float dt)
 
-### void OnNewConnection(ZNetPeer peer)
+### void OnNewConnection([ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) peer)
 
-### void RPC_ServerHandshake(ZRpc rpc)
+### void RPC_ServerHandshake([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc)
 
 ### void UpdatePassword()
 
 ### bool InPasswordDialog()
 
-### void RPC_ClientHandshake(ZRpc rpc, bool needPassword, string serverPasswordSalt)
+### void RPC_ClientHandshake([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, bool needPassword, string serverPasswordSalt)
 
 ### void OnPasswordEnter(string pwd)
 
 ### void OnPasswordOk()
 
-### void SendPeerInfo(ZRpc rpc, string password)
+### void SendPeerInfo([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, string password)
 
-### void RPC_PeerInfo(ZRpc rpc, ZPackage pkg)
+### void RPC_PeerInfo([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, [ZPackage](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZPackage) pkg)
 
 ### void SendDisconnect()
 
-### void SendDisconnect(ZNetPeer peer)
+### void SendDisconnect([ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) peer)
 
-### void RPC_Disconnect(ZRpc rpc)
+### void RPC_Disconnect([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc)
 
-### void RPC_Error(ZRpc rpc, int error)
+### void RPC_Error([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, int error)
 
-### bool IsConnected(int64 uid)
+### bool IsConnected(long uid)
 
-### void ClearPlayerData(ZNetPeer peer)
+### void ClearPlayerData([ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) peer)
 
-### void Disconnect(ZNetPeer peer)
+### void Disconnect([ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) peer)
 
 ### void FixedUpdate()
 
@@ -138,9 +138,9 @@
 
 ### void LateUpdate()
 
-### void UpdateNetTime(single dt)
+### void UpdateNetTime(float dt)
 
-### void UpdateBanList(single dt)
+### void UpdateBanList(float dt)
 
 ### void CheckWhiteList()
 
@@ -148,7 +148,7 @@
 
 ### void ConsoleSave()
 
-### void RPC_Save(ZRpc rpc)
+### void RPC_Save([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc)
 
 ### bool ListContainsId(SyncedList list, string id)
 
@@ -156,27 +156,27 @@
 
 ### World GetWorldIfIsHost()
 
-### void SendPeriodicData(single dt)
+### void SendPeriodicData(float dt)
 
 ### void SendNetTime()
 
-### void RPC_NetTime(ZRpc rpc, double time)
+### void RPC_NetTime([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, double time)
 
-### void RPC_RefPos(ZRpc rpc, Vector3 pos, bool publicRefPos)
+### void RPC_RefPos([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, Vector3 pos, bool publicRefPos)
 
-### void UpdatePeers(single dt)
+### void UpdatePeers(float dt)
 
 ### void CheckForIncommingServerConnections()
 
-### ZNetPeer GetPeerByPlayerName(string name)
+### [ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) GetPeerByPlayerName(string name)
 
-### ZNetPeer GetPeerByHostName(string endpoint)
+### [ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) GetPeerByHostName(string endpoint)
 
-### ZNetPeer GetPeer(int64 uid)
+### [ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) GetPeer(long uid)
 
-### ZNetPeer GetPeer(ZRpc rpc)
+### [ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer) GetPeer([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc)
 
-### List<ZNetPeer> GetConnectedPeers()
+### List\<[ZNetPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNetPeer)\> GetConnectedPeers()
 
 ### void SaveWorld(bool sync)
 
@@ -192,15 +192,15 @@
 
 ### int GetHostPort()
 
-### int64 GetUID()
+### long GetUID()
 
-### int64 GetWorldUID()
+### long GetWorldUID()
 
 ### string GetWorldName()
 
-### void SetCharacterID(ZDOID id)
+### void SetCharacterID([ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) id)
 
-### void RPC_CharacterID(ZRpc rpc, ZDOID characterID)
+### void RPC_CharacterID([ZRpc](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZRpc) rpc, [ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID) characterID)
 
 ### void SetPublicReferencePosition(bool pub)
 
@@ -210,11 +210,11 @@
 
 ### Vector3 GetReferencePosition()
 
-### List<ZDO> GetAllCharacterZDOS()
+### List\<[ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO)\> GetAllCharacterZDOS()
 
 ### int GetPeerConnections()
 
-### ZNat GetZNat()
+### [ZNat](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZNat) GetZNat()
 
 ### void SetServer(bool server, bool openServer, bool publicServer, string serverName, string password, World world)
 
@@ -226,7 +226,7 @@
 
 ### void SetServerHost(string remotePlayerId)
 
-### void SetServerHost(uint64 serverID)
+### void SetServerHost(ulong serverID)
 
 ### void SetServerHost(string host, int port, OnlineBackendType backend)
 

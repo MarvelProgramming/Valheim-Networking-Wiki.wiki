@@ -6,11 +6,11 @@
 
 ### void OwnerSync()
 
-### bool GetRelativePosition(ZDO zdo, zdoid parent, string attachJoint, vector3 relativePos, quaternion relativeRot, vector3 relativeVel)
+### bool GetRelativePosition([ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) zdo, [zdoid](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/zdoid) parent, string attachJoint, vector3 relativePos, quaternion relativeRot, vector3 relativeVel)
 
-### void SyncPosition(ZDO zdo, single dt, bool usedLocalRotation)
+### void SyncPosition([ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) zdo, float dt, bool usedLocalRotation)
 
-### void ClientSync(single dt)
+### void ClientSync(float dt)
 
 ### void FixedUpdate()
 

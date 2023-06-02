@@ -16,7 +16,7 @@
 
 ### void ClaimOwnership()
 
-### ZDO GetZDO()
+### [ZDO](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDO) GetZDO()
 
 ### bool IsValid()
 
@@ -34,13 +34,13 @@
 
 ### void Unregister(string name)
 
-### void HandleRoutedRPC(RoutedRPCData rpcData)
+### void HandleRoutedRPC([RoutedRPCData](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/RoutedRPCData) rpcData)
 
-### void InvokeRPC(int64 targetID, string method, Object[] parameters)
+### void InvokeRPC(long targetID, string method, Object[] parameters)
 
 ### void InvokeRPC(string method, Object[] parameters)
 
-### Object[] Deserialize(int64 callerID, ParameterInfo[] paramInfo, ZPackage pkg)
+### Object[] Deserialize(long callerID, ParameterInfo[] paramInfo, [ZPackage](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZPackage) pkg)
 
 ### void StartGhostInit()
 

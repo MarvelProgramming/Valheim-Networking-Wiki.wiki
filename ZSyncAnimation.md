@@ -12,16 +12,16 @@
 
 ### void SetBool(int hash, bool value)
 
-### void SetFloat(string name, single value)
+### void SetFloat(string name, float value)
 
-### void SetFloat(int hash, single value)
+### void SetFloat(int hash, float value)
 
 ### void SetInt(string name, int value)
 
 ### void SetInt(int hash, int value)
 
-### void RPC_SetTrigger(int64 sender, string name)
+### void RPC_SetTrigger(long sender, string name)
 
-### void SetSpeed(single speed)
+### void SetSpeed(float speed)
 
 ### bool IsOwner()

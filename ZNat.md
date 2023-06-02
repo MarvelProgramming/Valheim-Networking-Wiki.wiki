@@ -2,6 +2,6 @@
 
 ### void SetPort(int port)
 
-### void Update(single dt)
+### void Update(float dt)
 
 ### bool GetStatus()
