@@ -1,7 +1,5 @@
-C:\Users\marve\source\repos\Valheim-Networking-Wiki\Valheim-Networking-Wiki.wiki\ZNetPeer.md
+### Void Dispose()
 
-## Void Dispose()
+### Boolean IsReady()
 
-## Boolean IsReady()
-
-## UnityEngine.Vector3 GetRefPos()
+### UnityEngine.Vector3 GetRefPos()

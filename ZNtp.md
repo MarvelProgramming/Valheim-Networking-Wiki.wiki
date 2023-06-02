@@ -1,13 +1,11 @@
-C:\Users\marve\source\repos\Valheim-Networking-Wiki\Valheim-Networking-Wiki.wiki\ZNtp.md
+### Void Dispose()
 
-## Void Dispose()
+### Boolean GetStatus()
 
-## Boolean GetStatus()
+### Void Update(Single)
 
-## Void Update(Single)
+### Void NtpThread()
 
-## Void NtpThread()
+### System.DateTime GetTime()
 
-## System.DateTime GetTime()
-
-## Boolean GetNetworkTime(System.String, System.DateTime ByRef)
+### Boolean GetNetworkTime(System.String, System.DateTime ByRef)

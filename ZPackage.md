@@ -1,113 +1,93 @@
-C:\Users\marve\source\repos\Valheim-Networking-Wiki\Valheim-Networking-Wiki.wiki\ZPackage.md
+### Void Load(Byte[])
 
-## Void Load(Byte[])
+### Void Write(ZPackage)
 
-## Void Write(ZPackage)
+### Void WriteCompressed(ZPackage)
 
-## Void WriteCompressed(ZPackage)
+### Void Write(Byte[])
 
-## Void Write(Byte[])
+### Void Write(Byte)
 
-## Void Write(Byte)
+### Void Write(SByte)
 
-## Void Write(SByte)
+### Void Write(Char)
 
-## Void Write(Char)
+### Void Write(Boolean)
 
-## Void Write(Boolean)
+### Void Write(Int32)
 
-## Void Write(Int32)
+### Void Write(Int16)
 
-## Void Write(Int16)
+### Void Write(UInt32)
 
-## Void Write(UInt32)
+### Void Write(UInt64)
 
-## Void Write(UInt64)
+### Void Write(Int64)
 
-## Void Write(Int64)
+### Void Write(Single)
 
-## Void Write(Single)
+### Void Write(Double)
 
-## Void Write(Double)
+### Void Write(System.String)
 
-## Void Write(System.String)
+### Void Write(ZDOID)
 
-## Void Write(ZDOID)
+### Void Write(UnityEngine.Vector3)
 
-## Void Write(UnityEngine.Vector3)
+### Void Write(Vector2i)
 
-## Void Write(Vector2i)
+### Void Write(UnityEngine.Quaternion)
 
-## Void Write(UnityEngine.Quaternion)
+### ZDOID ReadZDOID()
 
-## ZDOID ReadZDOID()
+### Boolean ReadBool()
 
-## Boolean ReadBool()
+### Char ReadChar()
 
-## Char ReadChar()
+### Byte ReadByte()
 
-## Byte ReadByte()
+### SByte ReadSByte()
 
-## SByte ReadSByte()
+### Int16 ReadShort()
 
-## Int16 ReadShort()
+### Int32 ReadInt()
 
-## Int32 ReadInt()
+### UInt32 ReadUInt()
 
-## UInt32 ReadUInt()
+### Int64 ReadLong()
 
-## Int64 ReadLong()
+### UInt64 ReadULong()
 
-## UInt64 ReadULong()
+### Single ReadSingle()
 
-## Single ReadSingle()
+### Double ReadDouble()
 
-## Double ReadDouble()
+### System.String ReadString()
 
-## System.String ReadString()
+### UnityEngine.Vector3 ReadVector3()
 
-## UnityEngine.Vector3 ReadVector3()
+### Vector2i ReadVector2i()
 
-## Vector2i ReadVector2i()
+### UnityEngine.Quaternion ReadQuaternion()
 
-## UnityEngine.Quaternion ReadQuaternion()
+### ZPackage ReadCompressedPackage()
 
-## ZPackage ReadCompressedPackage()
+### ZPackage ReadPackage()
 
-## ZPackage ReadPackage()
+### Void ReadPackage(ZPackage ByRef)
 
-## Void ReadPackage(ZPackage ByRef)
+### Byte[] ReadByteArray()
 
-## Byte[] ReadByteArray()
+### System.String GetBase64()
 
-## System.String GetBase64()
+### Byte[] GetArray()
 
-## Byte[] GetArray()
+### Void SetPos(Int32)
 
-## Void SetPos(Int32)
+### Int32 GetPos()
 
-## Int32 GetPos()
+### Int32 Size()
 
-## Int32 Size()
+### Void Clear()
 
-## Void Clear()
-
-## Byte[] GenerateHash()
-
-## Byte[] ReadByteArray()
-
-## Byte[] GetArray()
-
-## Byte[] GenerateHash()
-
-## Byte[] ReadByteArray()
-
-## Byte[] GetArray()
-
-## Byte[] GenerateHash()
-
-## Byte[] ReadByteArray()
-
-## Byte[] GetArray()
-
-## Byte[] GenerateHash()
+### Byte[] GenerateHash()
