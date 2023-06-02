@@ -105,3 +105,9 @@ C:\Users\marve\source\repos\Valheim-Networking-Wiki\Valheim-Networking-Wiki.wiki
 ## Byte[] GetArray()
 
 ## Byte[] GenerateHash()
+
+## Byte[] ReadByteArray()
+
+## Byte[] GetArray()
+
+## Byte[] GenerateHash()

@@ -271,3 +271,17 @@ C:\Users\marve\source\repos\Valheim-Networking-Wiki\Valheim-Networking-Wiki.wiki
 ## System.Collections.Generic.List`1[ZNetPeer] GetConnectedPeers()
 
 ## System.Collections.Generic.List`1[ZDO] GetAllCharacterZDOS()
+
+## System.Collections.Generic.List`1[ZNet+PlayerInfo] GetPlayerList()
+
+## System.Collections.Generic.List`1[ZNetPeer] GetPeers()
+
+## Void <OnSteamServerRegistered>g__RetryRegisterAfterDelay|7_0(Single)
+
+## System.Collections.IEnumerator <OnSteamServerRegistered>g__DelayThenRegisterCoroutine|7_1(Single)
+
+## System.String <SaveWorldThread>g__GetBackupPath|59_0(System.String, System.DateTime)
+
+## System.Collections.Generic.List`1[ZNetPeer] GetConnectedPeers()
+
+## System.Collections.Generic.List`1[ZDO] GetAllCharacterZDOS()
