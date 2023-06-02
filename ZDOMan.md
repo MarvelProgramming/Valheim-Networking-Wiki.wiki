@@ -14,7 +14,7 @@
 
 ### ZDO CreateNewZDO(Vector3 position)
 
-### ZDO CreateNewZDO(ZDOID uid, Vector3 position)
+### [ZDO]() CreateNewZDO(ZDOID uid, Vector3 position)
 
 ### void AddToSector(ZDO zdo, Vector2i sector)
 
