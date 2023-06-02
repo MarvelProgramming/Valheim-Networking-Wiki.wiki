@@ -1,5 +1,3 @@
-## ZNat
-
 ## ZNet
 
 Handles basic interactions with clients and a server. e.g. player joining server, password change, kicking, banning, playerlist, etc. There's only 1 of these in the game scene.
