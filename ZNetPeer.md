@@ -1,5 +1,5 @@
-### Void Dispose()
+### void Dispose()
 
-### Boolean IsReady()
+### bool IsReady()
 
-### UnityEngine.Vector3 GetRefPos()
+### Vector3 GetRefPos()

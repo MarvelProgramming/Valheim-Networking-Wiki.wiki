@@ -1,19 +1,19 @@
-### Void Awake()
+### void Awake()
 
-### UnityEngine.Vector3 GetVelocity()
+### Vector3 GetVelocity()
 
-### UnityEngine.Vector3 GetPosition()
+### Vector3 GetPosition()
 
-### Void OwnerSync()
+### void OwnerSync()
 
-### Boolean GetRelativePosition(ZDO, ZDOID ByRef, System.String ByRef, UnityEngine.Vector3 ByRef, UnityEngine.Quaternion ByRef, UnityEngine.Vector3 ByRef)
+### bool GetRelativePosition(ZDO zdo, zdoid parent, string attachJoint, vector3 relativePos, quaternion relativeRot, vector3 relativeVel)
 
-### Void SyncPosition(ZDO, Single, Boolean ByRef)
+### void SyncPosition(ZDO zdo, single dt, bool usedLocalRotation)
 
-### Void ClientSync(Single)
+### void ClientSync(single dt)
 
-### Void FixedUpdate()
+### void FixedUpdate()
 
-### Void LateUpdate()
+### void LateUpdate()
 
-### Void SyncNow()
+### void SyncNow()

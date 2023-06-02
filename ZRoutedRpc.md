@@ -1,33 +1,33 @@
-### Void SetUID(Int64)
+### void SetUID(int64 uid)
 
-### Void AddPeer(ZNetPeer)
+### void AddPeer(ZNetPeer peer)
 
-### Void RemovePeer(ZNetPeer)
+### void RemovePeer(ZNetPeer peer)
 
-### ZNetPeer GetPeer(Int64)
+### ZNetPeer GetPeer(int64 uid)
 
-### Void InvokeRoutedRPC(Int64, System.String, System.Object[])
+### void InvokeRoutedRPC(int64 targetPeerID, string methodName, Object[] parameters)
 
-### Void InvokeRoutedRPC(System.String, System.Object[])
+### void InvokeRoutedRPC(string methodName, Object[] parameters)
 
-### Int64 GetServerPeerID()
+### int64 GetServerPeerID()
 
-### Void InvokeRoutedRPC(Int64, ZDOID, System.String, System.Object[])
+### void InvokeRoutedRPC(int64 targetPeerID, ZDOID targetZDO, string methodName, Object[] parameters)
 
-### Void RouteRPC(RoutedRPCData)
+### void RouteRPC(RoutedRPCData rpcData)
 
-### Void RPC_RoutedRPC(ZRpc, ZPackage)
+### void RPC_RoutedRPC(ZRpc rpc, ZPackage pkg)
 
-### Void HandleRoutedRPC(RoutedRPCData)
+### void HandleRoutedRPC(RoutedRPCData data)
 
-### Void Register(System.String, System.Action`1[System.Int64])
+### void Register(string name, Action`1[Int64] f)
 
-### Void Register[T](System.String, System.Action`2[System.Int64,T])
+### void Register(string name, Action`2[Int64,T] f)
 
-### Void Register[T,U](System.String, System.Action`3[System.Int64,T,U])
+### void Register(string name, Action`3[Int64,T,U] f)
 
-### Void Register[T,U,V](System.String, System.Action`4[System.Int64,T,U,V])
+### void Register(string name, Action`4[Int64,T,U,V] f)
 
-### Void Register[T,U,V,B](System.String, Method)
+### void Register(string name, Method[T,U,V,B] f)
 
-### Void Register[T,U,V,B,K](System.String, Method)
+### void Register(string name, Method[T,U,V,B,K] f)

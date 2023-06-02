@@ -1,7 +1,7 @@
-### Void IncRecvBytes(Int32)
+### void IncRecvBytes(int count)
 
-### Void IncSentBytes(Int32)
+### void IncSentBytes(int count)
 
-### Void GetAndResetStats(Int32 ByRef, Int32 ByRef)
+### void GetAndResetStats(int totalSent, int totalRecv)
 
-### Void GetConnectionQuality(Single ByRef, Single ByRef, Int32 ByRef, Single ByRef, Single ByRef)
+### void GetConnectionQuality(single localQuality, single remoteQuality, int ping, single outByteSec, single inByteSec)

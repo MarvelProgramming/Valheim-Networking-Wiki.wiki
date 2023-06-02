@@ -1,243 +1,237 @@
-### Void UpdatePlayerList()
+### void UpdatePlayerList()
 
-### Void SendPlayerList()
+### void SendPlayerList()
 
-### Void RPC_PlayerList(ZRpc, ZPackage)
+### void RPC_PlayerList(ZRpc rpc, ZPackage pkg)
 
-### System.Collections.Generic.List`1[ZNet+PlayerInfo] GetPlayerList()
+### List<PlayerInfo> GetPlayerList()
 
-### Void GetOtherPublicPlayers(System.Collections.Generic.List`1[ZNet+PlayerInfo])
+### void GetOtherPublicPlayers(List<PlayerInfo> playerList)
 
-### Int32 GetNrOfPlayers()
+### int GetNrOfPlayers()
 
-### Void GetNetStats(Single ByRef, Single ByRef, Int32 ByRef, Single ByRef, Single ByRef)
+### void GetNetStats(single localQuality, single remoteQuality, int ping, single outByteSec, single inByteSec)
 
-### Void SetNetTime(Double)
+### void SetNetTime(double time)
 
-### System.DateTime GetTime()
+### DateTime GetTime()
 
-### Single GetWrappedDayTimeSeconds()
+### single GetWrappedDayTimeSeconds()
 
-### Double GetTimeSeconds()
+### double GetTimeSeconds()
 
 ### ConnectionStatus GetConnectionStatus()
 
-### Boolean HasBadConnection()
+### bool HasBadConnection()
 
-### Single GetServerPing()
+### single GetServerPing()
 
 ### ZNetPeer GetServerPeer()
 
 ### ZRpc GetServerRPC()
 
-### System.Collections.Generic.List`1[ZNetPeer] GetPeers()
+### List<ZNetPeer> GetPeers()
 
-### Void RemotePrint(ZRpc, System.String)
+### void RemotePrint(ZRpc rpc, string text)
 
-### Void RPC_RemotePrint(ZRpc, System.String)
+### void RPC_RemotePrint(ZRpc rpc, string text)
 
-### Void Kick(System.String)
+### void Kick(string user)
 
-### Void RPC_Kick(ZRpc, System.String)
+### void RPC_Kick(ZRpc rpc, string user)
 
-### Void RPC_Kicked(ZRpc)
+### void RPC_Kicked(ZRpc rpc)
 
-### Void InternalKick(System.String)
+### void InternalKick(string user)
 
-### Void InternalKick(ZNetPeer)
+### void InternalKick(ZNetPeer peer)
 
-### Boolean IsAllowed(System.String, System.String)
+### bool IsAllowed(string hostName, string playerName)
 
-### Void Ban(System.String)
+### void Ban(string user)
 
-### Void RPC_Ban(ZRpc, System.String)
+### void RPC_Ban(ZRpc rpc, string user)
 
-### Void InternalBan(ZRpc, System.String)
+### void InternalBan(ZRpc rpc, string user)
 
-### Void Unban(System.String)
+### void Unban(string user)
 
-### Void RPC_Unban(ZRpc, System.String)
+### void RPC_Unban(ZRpc rpc, string user)
 
-### Void InternalUnban(ZRpc, System.String)
+### void InternalUnban(ZRpc rpc, string user)
 
-### Void PrintBanned()
+### void PrintBanned()
 
-### Void RPC_PrintBanned(ZRpc)
+### void RPC_PrintBanned(ZRpc rpc)
 
-### Void InternalPrintBanned(ZRpc)
+### void InternalPrintBanned(ZRpc rpc)
 
-### System.String ServerPasswordSalt()
+### string ServerPasswordSalt()
 
-### Void SetExternalError(ConnectionStatus)
+### void SetExternalError(ConnectionStatus error)
 
-### Void <OnSteamServerRegistered>g__RetryRegisterAfterDelay|7_0(Single)
+### void Awake()
 
-### System.Collections.IEnumerator <OnSteamServerRegistered>g__DelayThenRegisterCoroutine|7_1(Single)
+### void Start()
 
-### System.String <SaveWorldThread>g__GetBackupPath|59_0(System.String, System.DateTime)
+### string GetServerIP()
 
-### Void Awake()
+### string LocalIPAddress()
 
-### Void Start()
+### string GetPublicIP()
 
-### System.String GetServerIP()
+### void OnSteamServerRegistered(bool success)
 
-### System.String LocalIPAddress()
+### void Shutdown()
 
-### System.String GetPublicIP()
+### void StopAll()
 
-### Void OnSteamServerRegistered(Boolean)
+### void OnDestroy()
 
-### Void Shutdown()
+### ZNetPeer Connect(ISocket socket)
 
-### Void StopAll()
+### void Connect(string remotePlayerId)
 
-### Void OnDestroy()
+### void Connect(CSteamID hostID)
 
-### ZNetPeer Connect(ISocket)
+### void Connect(SteamNetworkingIPAddr host)
 
-### Void Connect(System.String)
+### void Connect(string host, int port)
 
-### Void Connect(Steamworks.CSteamID)
+### void UpdateClientConnector(single dt)
 
-### Void Connect(Steamworks.SteamNetworkingIPAddr)
+### void OnNewConnection(ZNetPeer peer)
 
-### Void Connect(System.String, Int32)
+### void RPC_ServerHandshake(ZRpc rpc)
 
-### Void UpdateClientConnector(Single)
+### void UpdatePassword()
 
-### Void OnNewConnection(ZNetPeer)
+### bool InPasswordDialog()
 
-### Void RPC_ServerHandshake(ZRpc)
+### void RPC_ClientHandshake(ZRpc rpc, bool needPassword, string serverPasswordSalt)
 
-### Void UpdatePassword()
+### void OnPasswordEnter(string pwd)
 
-### Boolean InPasswordDialog()
+### void OnPasswordOk()
 
-### Void RPC_ClientHandshake(ZRpc, Boolean, System.String)
+### void SendPeerInfo(ZRpc rpc, string password)
 
-### Void OnPasswordEnter(System.String)
+### void RPC_PeerInfo(ZRpc rpc, ZPackage pkg)
 
-### Void OnPasswordOk()
+### void SendDisconnect()
 
-### Void SendPeerInfo(ZRpc, System.String)
+### void SendDisconnect(ZNetPeer peer)
 
-### Void RPC_PeerInfo(ZRpc, ZPackage)
+### void RPC_Disconnect(ZRpc rpc)
 
-### Void SendDisconnect()
+### void RPC_Error(ZRpc rpc, int error)
 
-### Void SendDisconnect(ZNetPeer)
+### bool IsConnected(int64 uid)
 
-### Void RPC_Disconnect(ZRpc)
+### void ClearPlayerData(ZNetPeer peer)
 
-### Void RPC_Error(ZRpc, Int32)
+### void Disconnect(ZNetPeer peer)
 
-### Boolean IsConnected(Int64)
+### void FixedUpdate()
 
-### Void ClearPlayerData(ZNetPeer)
+### void Update()
 
-### Void Disconnect(ZNetPeer)
+### void LateUpdate()
 
-### Void FixedUpdate()
+### void UpdateNetTime(single dt)
 
-### Void Update()
+### void UpdateBanList(single dt)
 
-### Void LateUpdate()
+### void CheckWhiteList()
 
-### Void UpdateNetTime(Single)
+### bool IsSaving()
 
-### Void UpdateBanList(Single)
+### void ConsoleSave()
 
-### Void CheckWhiteList()
+### void RPC_Save(ZRpc rpc)
 
-### Boolean IsSaving()
+### bool ListContainsId(SyncedList list, string id)
 
-### Void ConsoleSave()
-
-### Void RPC_Save(ZRpc)
-
-### Boolean ListContainsId(SyncedList, System.String)
-
-### Void Save(Boolean)
+### void Save(bool sync)
 
 ### World GetWorldIfIsHost()
 
-### Void SendPeriodicData(Single)
+### void SendPeriodicData(single dt)
 
-### Void SendNetTime()
+### void SendNetTime()
 
-### Void RPC_NetTime(ZRpc, Double)
+### void RPC_NetTime(ZRpc rpc, double time)
 
-### Void RPC_RefPos(ZRpc, UnityEngine.Vector3, Boolean)
+### void RPC_RefPos(ZRpc rpc, Vector3 pos, bool publicRefPos)
 
-### Void UpdatePeers(Single)
+### void UpdatePeers(single dt)
 
-### Void CheckForIncommingServerConnections()
+### void CheckForIncommingServerConnections()
 
-### ZNetPeer GetPeerByPlayerName(System.String)
+### ZNetPeer GetPeerByPlayerName(string name)
 
-### ZNetPeer GetPeerByHostName(System.String)
+### ZNetPeer GetPeerByHostName(string endpoint)
 
-### ZNetPeer GetPeer(Int64)
+### ZNetPeer GetPeer(int64 uid)
 
-### ZNetPeer GetPeer(ZRpc)
+### ZNetPeer GetPeer(ZRpc rpc)
 
-### System.Collections.Generic.List`1[ZNetPeer] GetConnectedPeers()
+### List<ZNetPeer> GetConnectedPeers()
 
-### Void SaveWorld(Boolean)
+### void SaveWorld(bool sync)
 
-### Void UpdateSave()
+### void UpdateSave()
 
-### Void SaveWorldThread()
+### void SaveWorldThread()
 
-### Boolean ConsiderAutoBackup(System.String, FileSource, System.DateTime)
+### bool ConsiderAutoBackup(string path, FileSource source, DateTime now)
 
-### Void LoadWorld()
+### void LoadWorld()
 
-### Boolean CheckDataVersion(System.IO.BinaryReader, Int32 ByRef)
+### bool CheckDataVersion(BinaryReader reader, int version)
 
-### Int32 GetHostPort()
+### int GetHostPort()
 
-### Int64 GetUID()
+### int64 GetUID()
 
-### Int64 GetWorldUID()
+### int64 GetWorldUID()
 
-### System.String GetWorldName()
+### string GetWorldName()
 
-### Void SetCharacterID(ZDOID)
+### void SetCharacterID(ZDOID id)
 
-### Void RPC_CharacterID(ZRpc, ZDOID)
+### void RPC_CharacterID(ZRpc rpc, ZDOID characterID)
 
-### Void SetPublicReferencePosition(Boolean)
+### void SetPublicReferencePosition(bool pub)
 
-### Boolean IsReferencePositionPublic()
+### bool IsReferencePositionPublic()
 
-### Void SetReferencePosition(UnityEngine.Vector3)
+### void SetReferencePosition(Vector3 pos)
 
-### UnityEngine.Vector3 GetReferencePosition()
+### Vector3 GetReferencePosition()
 
-### System.Collections.Generic.List`1[ZDO] GetAllCharacterZDOS()
+### List<ZDO> GetAllCharacterZDOS()
 
-### Int32 GetPeerConnections()
+### int GetPeerConnections()
 
 ### ZNat GetZNat()
 
-### Void SetServer(Boolean, Boolean, Boolean, System.String, System.String, World)
+### void SetServer(bool server, bool openServer, bool publicServer, string serverName, string password, World world)
 
-### System.String HashPassword(System.String, System.String)
+### string HashPassword(string password, string salt)
 
-### Void ResetServerHost()
+### void ResetServerHost()
 
-### Boolean HasServerHost()
+### bool HasServerHost()
 
-### Void SetServerHost(System.String)
+### void SetServerHost(string remotePlayerId)
 
-### Void SetServerHost(UInt64)
+### void SetServerHost(uint64 serverID)
 
-### Void SetServerHost(System.String, Int32, OnlineBackendType)
+### void SetServerHost(string host, int port, OnlineBackendType backend)
 
-### System.String GetServerString(Boolean)
+### string GetServerString(bool includeBackend)
 
-### Boolean IsServer()
+### bool IsServer()
 
-### Boolean IsDedicated()
+### bool IsDedicated()

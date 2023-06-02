@@ -1,27 +1,27 @@
-### Void Awake()
+### void Awake()
 
-### Int32 GetHash(System.String)
+### int GetHash(string name)
 
-### Void FixedUpdate()
+### void FixedUpdate()
 
-### Void SyncParameters()
+### void SyncParameters()
 
-### Void SetTrigger(System.String)
+### void SetTrigger(string name)
 
-### Void SetBool(System.String, Boolean)
+### void SetBool(string name, bool value)
 
-### Void SetBool(Int32, Boolean)
+### void SetBool(int hash, bool value)
 
-### Void SetFloat(System.String, Single)
+### void SetFloat(string name, single value)
 
-### Void SetFloat(Int32, Single)
+### void SetFloat(int hash, single value)
 
-### Void SetInt(System.String, Int32)
+### void SetInt(string name, int value)
 
-### Void SetInt(Int32, Int32)
+### void SetInt(int hash, int value)
 
-### Void RPC_SetTrigger(Int64, System.String)
+### void RPC_SetTrigger(int64 sender, string name)
 
-### Void SetSpeed(Single)
+### void SetSpeed(single speed)
 
-### Boolean IsOwner()
+### bool IsOwner()

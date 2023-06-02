@@ -1,63 +1,63 @@
-### Void Awake()
+### void Awake()
 
-### Void OnDestroy()
+### void OnDestroy()
 
-### Void Shutdown()
+### void Shutdown()
 
-### Void AddInstance(ZDO, ZNetView)
+### void AddInstance(ZDO zdo, ZNetView nview)
 
-### Boolean IsPrefabZDOValid(ZDO)
+### bool IsPrefabZDOValid(ZDO zdo)
 
-### UnityEngine.GameObject CreateObject(ZDO)
+### GameObject CreateObject(ZDO zdo)
 
-### Void Destroy(UnityEngine.GameObject)
+### void Destroy(GameObject go)
 
-### UnityEngine.GameObject GetPrefab(Int32)
+### GameObject GetPrefab(int hash)
 
-### UnityEngine.GameObject GetPrefab(System.String)
+### GameObject GetPrefab(string name)
 
-### Int32 GetPrefabHash(UnityEngine.GameObject)
+### int GetPrefabHash(GameObject go)
 
-### Boolean IsAreaReady(UnityEngine.Vector3)
+### bool IsAreaReady(Vector3 point)
 
-### Boolean InLoadingScreen()
+### bool InLoadingScreen()
 
-### Void CreateObjects(System.Collections.Generic.List`1[ZDO], System.Collections.Generic.List`1[ZDO])
+### void CreateObjects(List<ZDO> currentNearObjects, List<ZDO> currentDistantObjects)
 
-### Void CreateObjectsSorted(System.Collections.Generic.List`1[ZDO], Int32, Int32 ByRef)
+### void CreateObjectsSorted(List<ZDO> currentNearObjects, int maxCreatedPerFrame, int created)
 
-### Int32 ZDOCompare(ZDO, ZDO)
+### int ZDOCompare(ZDO x, ZDO y)
 
-### Void CreateDistantObjects(System.Collections.Generic.List`1[ZDO], Int32, Int32 ByRef)
+### void CreateDistantObjects(List<ZDO> objects, int maxCreatedPerFrame, int created)
 
-### Void OnZDODestroyed(ZDO)
+### void OnZDODestroyed(ZDO zdo)
 
-### Void RemoveObjects(System.Collections.Generic.List`1[ZDO], System.Collections.Generic.List`1[ZDO])
+### void RemoveObjects(List<ZDO> currentNearObjects, List<ZDO> currentDistantObjects)
 
-### ZNetView FindInstance(ZDO)
+### ZNetView FindInstance(ZDO zdo)
 
-### Boolean HaveInstance(ZDO)
+### bool HaveInstance(ZDO zdo)
 
-### UnityEngine.GameObject FindInstance(ZDOID)
+### GameObject FindInstance(ZDOID id)
 
-### Void Update()
+### void Update()
 
-### Void CreateDestroyObjects()
+### void CreateDestroyObjects()
 
-### Boolean InActiveArea(Vector2i, UnityEngine.Vector3)
+### bool InActiveArea(Vector2i zone, Vector3 refPoint)
 
-### Boolean InActiveArea(Vector2i, Vector2i)
+### bool InActiveArea(Vector2i zone, Vector2i refCenterZone)
 
-### Boolean OutsideActiveArea(UnityEngine.Vector3)
+### bool OutsideActiveArea(Vector3 point)
 
-### Boolean OutsideActiveArea(UnityEngine.Vector3, UnityEngine.Vector3)
+### bool OutsideActiveArea(Vector3 point, Vector3 refPoint)
 
-### Boolean HaveInstanceInSector(Vector2i)
+### bool HaveInstanceInSector(Vector2i sector)
 
-### Int32 NrOfInstances()
+### int NrOfInstances()
 
-### Void SpawnObject(UnityEngine.Vector3, UnityEngine.Quaternion, UnityEngine.GameObject)
+### void SpawnObject(Vector3 pos, Quaternion rot, GameObject prefab)
 
-### System.Collections.Generic.List`1[System.String] GetPrefabNames()
+### List<String> GetPrefabNames()
 
-### Void RPC_SpawnObject(Int64, UnityEngine.Vector3, UnityEngine.Quaternion, Int32)
+### void RPC_SpawnObject(int64 spawner, Vector3 pos, Quaternion rot, int prefabHash)

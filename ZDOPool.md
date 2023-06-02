@@ -1,15 +1,15 @@
-### ZDO Create(ZDOMan, ZDOID, UnityEngine.Vector3)
+### ZDO Create(ZDOMan man, ZDOID id, Vector3 position)
 
-### ZDO Create(ZDOMan)
+### ZDO Create(ZDOMan man)
 
-### Void Release(System.Collections.Generic.Dictionary`2[ZDOID,ZDO])
+### void Release(Dictionary`2[ZDOID,ZDO] objects)
 
-### Void Release(ZDO)
+### void Release(ZDO zdo)
 
 ### ZDO Get()
 
-### Int32 GetPoolSize()
+### int GetPoolSize()
 
-### Int32 GetPoolActive()
+### int GetPoolActive()
 
-### Int32 GetPoolTotal()
+### int GetPoolTotal()

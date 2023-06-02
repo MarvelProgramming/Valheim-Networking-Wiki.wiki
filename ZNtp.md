@@ -1,11 +1,11 @@
-### Void Dispose()
+### void Dispose()
 
-### Boolean GetStatus()
+### bool GetStatus()
 
-### Void Update(Single)
+### void Update(single dt)
 
-### Void NtpThread()
+### void NtpThread()
 
-### System.DateTime GetTime()
+### DateTime GetTime()
 
-### Boolean GetNetworkTime(System.String, System.DateTime ByRef)
+### bool GetNetworkTime(string ntpServer, datetime time)

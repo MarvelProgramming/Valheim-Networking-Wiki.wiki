@@ -1,5 +1,5 @@
-### Void ZDOSectorInvalidated(ZDO)
+### void ZDOSectorInvalidated(ZDO zdo)
 
-### Void ForceSendZDO(ZDOID)
+### void ForceSendZDO(ZDOID id)
 
-### Boolean ShouldSend(ZDO)
+### bool ShouldSend(ZDO zdo)

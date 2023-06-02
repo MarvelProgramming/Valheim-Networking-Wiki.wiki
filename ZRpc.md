@@ -1,39 +1,39 @@
-### Void Dispose()
+### void Dispose()
 
 ### ISocket GetSocket()
 
-### ErrorCode Update(Single)
+### ErrorCode Update(single dt)
 
-### Void UpdatePing(Single)
+### void UpdatePing(single dt)
 
-### Void ReceivePing(ZPackage)
+### void ReceivePing(ZPackage package)
 
-### Single GetTimeSinceLastPing()
+### single GetTimeSinceLastPing()
 
-### Boolean IsConnected()
+### bool IsConnected()
 
-### Void HandlePackage(ZPackage)
+### void HandlePackage(ZPackage package)
 
-### Void Register(System.String, Method)
+### void Register(string name, Method f)
 
-### Void Register[T](System.String, System.Action`2[ZRpc,T])
+### void Register(string name, Action`2[ZRpc,T] f)
 
-### Void Register[T,U](System.String, System.Action`3[ZRpc,T,U])
+### void Register(string name, Action`3[ZRpc,T,U] f)
 
-### Void Register[T,U,V](System.String, System.Action`4[ZRpc,T,U,V])
+### void Register(string name, Action`4[ZRpc,T,U,V] f)
 
-### Void Register[T,U,V,W](System.String, Method)
+### void Register(string name, Method[T,U,V,W] f)
 
-### Void Unregister(System.String)
+### void Unregister(string name)
 
-### Void Invoke(System.String, System.Object[])
+### void Invoke(string method, Object[] parameters)
 
-### Void SendPackage(ZPackage)
+### void SendPackage(ZPackage pkg)
 
-### Void Serialize(System.Object[], ZPackage ByRef)
+### void Serialize(Object[] parameters, zpackage pkg)
 
-### System.Object[] Deserialize(ZRpc, System.Reflection.ParameterInfo[], ZPackage)
+### Object[] Deserialize(ZRpc rpc, ParameterInfo[] paramInfo, ZPackage pkg)
 
-### Void Deserialize(System.Reflection.ParameterInfo[], ZPackage, System.Collections.Generic.List`1[System.Object] ByRef)
+### void Deserialize(ParameterInfo[] paramInfo, ZPackage pkg, list<object> parameters)
 
-### Void SetLongTimeout(Boolean)
+### void SetLongTimeout(bool enable)

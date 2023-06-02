@@ -1,93 +1,93 @@
-### Void Load(Byte[])
+### void Load(Byte[] data)
 
-### Void Write(ZPackage)
+### void Write(ZPackage pkg)
 
-### Void WriteCompressed(ZPackage)
+### void WriteCompressed(ZPackage pkg)
 
-### Void Write(Byte[])
+### void Write(Byte[] array)
 
-### Void Write(Byte)
+### void Write(byte data)
 
-### Void Write(SByte)
+### void Write(sbyte data)
 
-### Void Write(Char)
+### void Write(char data)
 
-### Void Write(Boolean)
+### void Write(bool data)
 
-### Void Write(Int32)
+### void Write(int data)
 
-### Void Write(Int16)
+### void Write(int16 data)
 
-### Void Write(UInt32)
+### void Write(uint32 data)
 
-### Void Write(UInt64)
+### void Write(uint64 data)
 
-### Void Write(Int64)
+### void Write(int64 data)
 
-### Void Write(Single)
+### void Write(single data)
 
-### Void Write(Double)
+### void Write(double data)
 
-### Void Write(System.String)
+### void Write(string data)
 
-### Void Write(ZDOID)
+### void Write(ZDOID id)
 
-### Void Write(UnityEngine.Vector3)
+### void Write(Vector3 v3)
 
-### Void Write(Vector2i)
+### void Write(Vector2i v2)
 
-### Void Write(UnityEngine.Quaternion)
+### void Write(Quaternion q)
 
 ### ZDOID ReadZDOID()
 
-### Boolean ReadBool()
+### bool ReadBool()
 
-### Char ReadChar()
+### char ReadChar()
 
-### Byte ReadByte()
+### byte ReadByte()
 
-### SByte ReadSByte()
+### sbyte ReadSByte()
 
-### Int16 ReadShort()
+### int16 ReadShort()
 
-### Int32 ReadInt()
+### int ReadInt()
 
-### UInt32 ReadUInt()
+### uint32 ReadUInt()
 
-### Int64 ReadLong()
+### int64 ReadLong()
 
-### UInt64 ReadULong()
+### uint64 ReadULong()
 
-### Single ReadSingle()
+### single ReadSingle()
 
-### Double ReadDouble()
+### double ReadDouble()
 
-### System.String ReadString()
+### string ReadString()
 
-### UnityEngine.Vector3 ReadVector3()
+### Vector3 ReadVector3()
 
 ### Vector2i ReadVector2i()
 
-### UnityEngine.Quaternion ReadQuaternion()
+### Quaternion ReadQuaternion()
 
 ### ZPackage ReadCompressedPackage()
 
 ### ZPackage ReadPackage()
 
-### Void ReadPackage(ZPackage ByRef)
+### void ReadPackage(zpackage pkg)
 
 ### Byte[] ReadByteArray()
 
-### System.String GetBase64()
+### string GetBase64()
 
 ### Byte[] GetArray()
 
-### Void SetPos(Int32)
+### void SetPos(int pos)
 
-### Int32 GetPos()
+### int GetPos()
 
-### Int32 Size()
+### int Size()
 
-### Void Clear()
+### void Clear()
 
 ### Byte[] GenerateHash()

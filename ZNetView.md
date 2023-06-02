@@ -1,47 +1,47 @@
-### Void Awake()
+### void Awake()
 
-### Void SetLocalScale(UnityEngine.Vector3)
+### void SetLocalScale(Vector3 scale)
 
-### Void OnDestroy()
+### void OnDestroy()
 
-### Void SetPersistent(Boolean)
+### void SetPersistent(bool persistent)
 
-### System.String GetPrefabName()
+### string GetPrefabName()
 
-### Void Destroy()
+### void Destroy()
 
-### Boolean IsOwner()
+### bool IsOwner()
 
-### Boolean HasOwner()
+### bool HasOwner()
 
-### Void ClaimOwnership()
+### void ClaimOwnership()
 
 ### ZDO GetZDO()
 
-### Boolean IsValid()
+### bool IsValid()
 
-### Void ResetZDO()
+### void ResetZDO()
 
-### Void Register(System.String, System.Action`1[System.Int64])
+### void Register(string name, Action`1[Int64] f)
 
-### Void Register[T](System.String, System.Action`2[System.Int64,T])
+### void Register(string name, Action`2[Int64,T] f)
 
-### Void Register[T,U](System.String, System.Action`3[System.Int64,T,U])
+### void Register(string name, Action`3[Int64,T,U] f)
 
-### Void Register[T,U,V](System.String, System.Action`4[System.Int64,T,U,V])
+### void Register(string name, Action`4[Int64,T,U,V] f)
 
-### Void Register[T,U,V,B](System.String, Method)
+### void Register(string name, Method[T,U,V,B] f)
 
-### Void Unregister(System.String)
+### void Unregister(string name)
 
-### Void HandleRoutedRPC(RoutedRPCData)
+### void HandleRoutedRPC(RoutedRPCData rpcData)
 
-### Void InvokeRPC(Int64, System.String, System.Object[])
+### void InvokeRPC(int64 targetID, string method, Object[] parameters)
 
-### Void InvokeRPC(System.String, System.Object[])
+### void InvokeRPC(string method, Object[] parameters)
 
-### System.Object[] Deserialize(Int64, System.Reflection.ParameterInfo[], ZPackage)
+### Object[] Deserialize(int64 callerID, ParameterInfo[] paramInfo, ZPackage pkg)
 
-### Void StartGhostInit()
+### void StartGhostInit()
 
-### Void FinishGhostInit()
+### void FinishGhostInit()

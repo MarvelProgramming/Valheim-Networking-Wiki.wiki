@@ -1,11 +1,11 @@
-### System.String ToString()
+### string ToString()
 
-### Boolean op_Equality(ZDOID, ZDOID)
+### bool op_Equality(ZDOID a, ZDOID b)
 
-### Boolean op_Inequality(ZDOID, ZDOID)
+### bool op_Inequality(ZDOID a, ZDOID b)
 
-### Boolean Equals(ZDOID)
+### bool Equals(ZDOID other)
 
-### Int32 GetHashCode()
+### int GetHashCode()
 
-### Boolean IsNone()
+### bool IsNone()

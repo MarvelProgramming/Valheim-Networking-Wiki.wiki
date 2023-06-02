@@ -1,125 +1,125 @@
-### Void ResetSectorArray()
+### void ResetSectorArray()
 
-### Void ShutDown()
+### void ShutDown()
 
-### Void PrepareSave()
+### void PrepareSave()
 
-### Void SaveAsync(System.IO.BinaryWriter)
+### void SaveAsync(BinaryWriter writer)
 
-### Void Load(System.IO.BinaryReader, Int32)
+### void Load(BinaryReader reader, int version)
 
-### Void RemoveOldGeneratedZDOS()
+### void RemoveOldGeneratedZDOS()
 
-### Void CapDeadZDOList()
+### void CapDeadZDOList()
 
-### ZDO CreateNewZDO(UnityEngine.Vector3)
+### ZDO CreateNewZDO(Vector3 position)
 
-### ZDO CreateNewZDO(ZDOID, UnityEngine.Vector3)
+### ZDO CreateNewZDO(ZDOID uid, Vector3 position)
 
-### Void AddToSector(ZDO, Vector2i)
+### void AddToSector(ZDO zdo, Vector2i sector)
 
-### Void ZDOSectorInvalidated(ZDO)
+### void ZDOSectorInvalidated(ZDO zdo)
 
-### Void RemoveFromSector(ZDO, Vector2i)
+### void RemoveFromSector(ZDO zdo, Vector2i sector)
 
-### ZDO GetZDO(ZDOID)
+### ZDO GetZDO(ZDOID id)
 
-### Void AddPeer(ZNetPeer)
+### void AddPeer(ZNetPeer netPeer)
 
-### Void RemovePeer(ZNetPeer)
+### void RemovePeer(ZNetPeer netPeer)
 
-### ZDOPeer FindPeer(ZNetPeer)
+### ZDOPeer FindPeer(ZNetPeer netPeer)
 
-### ZDOPeer FindPeer(ZRpc)
+### ZDOPeer FindPeer(ZRpc rpc)
 
-### Void Update(Single)
+### void Update(single dt)
 
-### Void UpdateStats(Single)
+### void UpdateStats(single dt)
 
-### Void SendZDOToPeers(Single)
+### void SendZDOToPeers(single dt)
 
-### Void SendZDOToPeers2(Single)
+### void SendZDOToPeers2(single dt)
 
-### Void FlushClientObjects()
+### void FlushClientObjects()
 
-### Void ReleaseZDOS(Single)
+### void ReleaseZDOS(single dt)
 
-### Boolean IsInPeerActiveArea(Vector2i, Int64)
+### bool IsInPeerActiveArea(Vector2i sector, int64 uid)
 
-### Void ReleaseNearbyZDOS(UnityEngine.Vector3, Int64)
+### void ReleaseNearbyZDOS(Vector3 refPosition, int64 uid)
 
-### Void DestroyZDO(ZDO)
+### void DestroyZDO(ZDO zdo)
 
-### Void SendDestroyed()
+### void SendDestroyed()
 
-### Void RPC_DestroyZDO(Int64, ZPackage)
+### void RPC_DestroyZDO(int64 sender, ZPackage pkg)
 
-### Void HandleDestroyedZDO(ZDOID)
+### void HandleDestroyedZDO(ZDOID uid)
 
-### Void SendAllZDOs(ZDOPeer)
+### void SendAllZDOs(ZDOPeer peer)
 
-### Boolean SendZDOs(ZDOPeer, Boolean)
+### bool SendZDOs(ZDOPeer peer, bool flush)
 
-### Void RPC_ZDOData(ZRpc, ZPackage)
+### void RPC_ZDOData(ZRpc rpc, ZPackage pkg)
 
-### Void FindSectorObjects(Vector2i, Int32, Int32, System.Collections.Generic.List`1[ZDO], System.Collections.Generic.List`1[ZDO])
+### void FindSectorObjects(Vector2i sector, int area, int distantArea, List<ZDO> sectorObjects, List<ZDO> distantSectorObjects)
 
-### Void FindSectorObjects(Vector2i, Int32, System.Collections.Generic.List`1[ZDO])
+### void FindSectorObjects(Vector2i sector, int area, List<ZDO> sectorObjects)
 
-### Void CreateSyncList(ZDOPeer, System.Collections.Generic.List`1[ZDO])
+### void CreateSyncList(ZDOPeer peer, List<ZDO> toSync)
 
-### Void AddForceSendZdos(ZDOPeer, System.Collections.Generic.List`1[ZDO])
+### void AddForceSendZdos(ZDOPeer peer, List<ZDO> syncList)
 
-### Int32 ServerSendCompare(ZDO, ZDO)
+### int ServerSendCompare(ZDO x, ZDO y)
 
-### Void ServerSortSendZDOS(System.Collections.Generic.List`1[ZDO], UnityEngine.Vector3, ZDOPeer)
+### void ServerSortSendZDOS(List<ZDO> objects, Vector3 refPos, ZDOPeer peer)
 
-### Int32 ClientSendCompare(ZDO, ZDO)
+### int ClientSendCompare(ZDO x, ZDO y)
 
-### Void ClientSortSendZDOS(System.Collections.Generic.List`1[ZDO], ZDOPeer)
+### void ClientSortSendZDOS(List<ZDO> objects, ZDOPeer peer)
 
-### Void PrintZdoList(System.Collections.Generic.List`1[ZDO])
+### void PrintZdoList(List<ZDO> zdos)
 
-### Void AddDistantObjects(ZDOPeer, Int32, System.Collections.Generic.List`1[ZDO])
+### void AddDistantObjects(ZDOPeer peer, int maxItems, List<ZDO> toSync)
 
-### Int64 GetMyID()
+### int64 GetMyID()
 
-### Int32 SectorToIndex(Vector2i)
+### int SectorToIndex(Vector2i s)
 
-### Void FindObjects(Vector2i, System.Collections.Generic.List`1[ZDO])
+### void FindObjects(Vector2i sector, List<ZDO> objects)
 
-### Void FindDistantObjects(Vector2i, System.Collections.Generic.List`1[ZDO])
+### void FindDistantObjects(Vector2i sector, List<ZDO> objects)
 
-### Void RemoveOrphanNonPersistentZDOS()
+### void RemoveOrphanNonPersistentZDOS()
 
-### Boolean IsPeerConnected(Int64)
+### bool IsPeerConnected(int64 uid)
 
-### Void GetAllZDOsWithPrefab(System.String, System.Collections.Generic.List`1[ZDO])
+### void GetAllZDOsWithPrefab(string prefab, List<ZDO> zdos)
 
-### Boolean InvalidZDO(ZDO)
+### bool InvalidZDO(ZDO zdo)
 
-### Boolean GetAllZDOsWithPrefabIterative(System.String, System.Collections.Generic.List`1[ZDO], Int32 ByRef)
+### bool GetAllZDOsWithPrefabIterative(string prefab, List<ZDO> zdos, int index)
 
-### System.Collections.Generic.List`1[ZDO] GetSaveClone()
+### List<ZDO> GetSaveClone()
 
-### Int32 NrOfObjects()
+### int NrOfObjects()
 
-### Int32 GetSentZDOs()
+### int GetSentZDOs()
 
-### Int32 GetRecvZDOs()
+### int GetRecvZDOs()
 
-### Void GetAverageStats(Single ByRef, Single ByRef)
+### void GetAverageStats(single sentZdos, single recvZdos)
 
-### Int32 GetClientChangeQueue()
+### int GetClientChangeQueue()
 
-### Void RequestZDO(ZDOID)
+### void RequestZDO(ZDOID id)
 
-### Void RPC_RequestZDO(Int64, ZDOID)
+### void RPC_RequestZDO(int64 sender, ZDOID id)
 
-### ZDOPeer GetPeer(Int64)
+### ZDOPeer GetPeer(int64 uid)
 
-### Void ForceSendZDO(ZDOID)
+### void ForceSendZDO(ZDOID id)
 
-### Void ForceSendZDO(Int64, ZDOID)
+### void ForceSendZDO(int64 peerID, ZDOID id)
 
-### Void ClientChanged(ZDOID)
+### void ClientChanged(ZDOID id)

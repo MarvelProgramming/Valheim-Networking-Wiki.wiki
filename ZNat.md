@@ -1,7 +1,7 @@
-### Void Dispose()
+### void Dispose()
 
-### Void SetPort(Int32)
+### void SetPort(int port)
 
-### Void Update(Single)
+### void Update(single dt)
 
-### Boolean GetStatus()
+### bool GetStatus()
