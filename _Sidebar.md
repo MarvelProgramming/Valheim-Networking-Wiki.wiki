@@ -1,5 +1,6 @@
 ### Overview
-* [ZSystem](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZSystem)
+<details>
+<summary>[ZSystem](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZSystem)</summary>
   * [ZDOID](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOID)
   * [ZDOMan](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOMan)
   * [ZDOPeer](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZDOPeer)
@@ -34,3 +35,4 @@
   * [ZPlayFabMatchmaking](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZPlayFabMatchmaking)
   * [ZPlayFabSocketState](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZPlayFabSocketState)
   * [ZPlayFabSocket](https://github.com/MarvelProgramming/Valheim-Networking-Wiki/wiki/ZPlayFabSocket)
+</details>
